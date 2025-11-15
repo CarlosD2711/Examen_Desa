@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chat App (Series I, II, III)</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Serie I: Login -->
+    <div class="card" id="login-container">
+        <form id="login-form">
+            <h2>Inicio de Sesión</h2>
+
+            <div class="input-group">
+                <label for="username">Usuario</label>
+                <input
+                    type="text"
+                    id="username"
+                    name="username"
+                    placeholder="oaranam3"
+                    autocomplete="username"
+                    required
+                />
+                <small class="hint">
+                    Ingresa solo la parte antes de @miumg.edu.gt
+                </small>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Contraseña</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="123456a"
+                    autocomplete="current-password"
+                    required
+                />
+            </div>
+
+            <button type="submit" id="login-button">Iniciar Sesión</button>
+            <div id="login-message" class="status-message"></div>
+        </form>
+    </div>
+
+    <!-- Serie II y III: Chat + Envío de mensajes -->
+    <div class="card hidden" id="message-container">
+        <div class="chat-header">
+            <h2>Chat General</h2>
+        </div>
+
+        <div id="chat-view" class="chat-view">
+            <p class="chat-loading">Cargando mensajes...</p>
+        </div>
+
+        <p class="connected-text">
+            Conectado como: <strong id="user-display"></strong>
+        </p>
+
+        <form id="message-form">
+            <div class="input-group">
+                <label for="message-content">Mensaje</label>
+                <textarea
+                    id="message-content"
+                    name="message-content"
+                    rows="3"
+                    placeholder="Escribe tu mensaje aquí..."
+                    required
+                ></textarea>
+            </div>
+
+            <button type="submit" id="send-button">Enviar Mensaje</button>
+            <div id="send-message" class="status-message"></div>
+        </form>
+
+        <button id="logout-button" class="secondary-button">Cerrar Sesión</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
